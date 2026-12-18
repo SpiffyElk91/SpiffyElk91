@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi there, I'm SpiffyElk91
 
-<!--
-**SpiffyElk91/SpiffyElk91** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+iOS developer who loves cycling and yoga
 
-Here are some ideas to get you started:
+I'm a iOS developer. Curious developer, occasional writer. Writing from Kyoto.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm up to
+
+- 🔨 Building my dotfiles
+- 📚 Learning Dart and SQL
+
+## Beyond code
+
+- Loves open source and reading papers
+- Usually outside when the weather cooperates
+
+## Daily drivers
+
+- Python & Flask, SQL & PostgreSQL, Rust, Lua, Java
+
+## Who am I
+
+- 🌱 Learning English and Estonian
+- 💬 Ask me about web performance
+
+_Feel free to reach out if something here resonates._
